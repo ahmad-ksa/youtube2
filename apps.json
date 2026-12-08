@@ -1,0 +1,33 @@
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1
+  },
+  "packages": [
+    {
+      "id": "youtube.leanback.v4",
+      "title": "YouTube LG",
+      "iconUri": "https://raw.githubusercontent.com/ahmad-ksa/youtube2/repo/icon.png",
+      "manifestUrl": "https://raw.githubusercontent.com/ahmad-ksa/youtube2/repo/youtube.leanback.v4.manifest.json",
+      "manifest": {
+        "id": "youtube.leanback.v4",
+        "version": "1.1.54",
+        "type": "web",
+        "title": "YouTube LG",
+        "appDescription": "مشغل يوتيوب بأعلى جودة بدون إعلانات (مثل SmartTube)",
+        "iconUri": "https://raw.githubusercontent.com/ahmad-ksa/youtube2/repo/icon.png",
+        "sourceUrl": "https://github.com/ahmad-ksa/youtube2",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/ahmad-ksa/youtube2/releases/download/v1.1.54/youtube.leanback.v4_1.1.54_all.ipk",
+        "ipkHash": {
+          "sha256": "ddc460dbaed6ef7c22b070707629237180327822afe2af744fe20cdc1f79c81c"
+        }
+      },
+      "category": "multimedia",
+      "shortDescription": "مشغل يوتيوب بأعلى جودة بدون إعلانات (مثل SmartTube)",
+      "version": "1.1.54"
+    }
+  ]
+}
