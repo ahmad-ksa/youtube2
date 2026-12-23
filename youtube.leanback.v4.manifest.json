@@ -1,0 +1,14 @@
+{
+  "id": "youtube.leanback.v4",
+  "version": "1.1.69",
+  "type": "web",
+  "title": "YouTube LG",
+  "appDescription": "مشغل يوتيوب بأعلى جودة بدون إعلانات (مثل SmartTube)",
+  "iconUri": "https://raw.githubusercontent.com/ahmad-ksa/youtube2/repo/icon.png",
+  "sourceUrl": "https://github.com/ahmad-ksa/youtube2",
+  "rootRequired": false,
+  "ipkUrl": "https://github.com/ahmad-ksa/youtube2/releases/download/v1.1.69/youtube.leanback.v4_1.1.69_all.ipk",
+  "ipkHash": {
+    "sha256": "b575e5fa261199db10b6e866c2cef4f8b30e5f706ea52e760dd6e4c0c4164f5f"
+  }
+}
